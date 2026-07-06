@@ -9,13 +9,9 @@ It demonstrates how to **list users by permission level** and how to **revoke ac
 - Linux/Ubuntu environment
 - `git` installed sudo apt-get install git
 - `jq` installed (for parsing JSON)
-- A **GitHub Personal Access Token** with scopes:
-
-# chmod 600 gitkey.pem
-
-# ssh -i gitkey.pem ubuntu@107.23.218.164
-
-
+- A **GitHub Personal Access Token** 
+chmod 600 gitkey.pem
+ssh -i gitkey.pem ubuntu@107.23.218.164
 
 Export your credentials before running scripts:
 ```bash
